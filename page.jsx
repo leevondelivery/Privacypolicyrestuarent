@@ -107,7 +107,7 @@ export default function PrivacyPolicyPage() {
             <span style={styles.highlight}>Leevon Delivery Restaurant</span> ("the Application") is a restaurant partner management platform owned and operated by Leevon ("we," "us," or "our"). We are committed to protecting the privacy of our merchant partners, restaurant owners, and their authorized representatives ("you").
           </p>
           <p style={styles.text}>
-            All merchant accounts are created and configured manually by our administration team — there is no self-registration within the Application. By using the Application, you agree to the data practices described in this policy.
+            All merchant accounts are created manually by our administration team or through our official partner registration platforms. There is no direct self-registration option within this Application. By using the Application, you agree to the data practices described in this policy.
           </p>
         </section>
 
