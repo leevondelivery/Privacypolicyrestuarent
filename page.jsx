@@ -6,7 +6,7 @@ export default function PrivacyPolicyPage() {
       fontFamily: "'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
       lineHeight: "1.7",
       color: "#2C2C2A",
-      backgroundColor: "#FAF9F5", // Warm beige background matching app theme
+      backgroundColor: "#FAF9F5", 
       margin: 0,
       padding: "60px 20px",
       minHeight: "100vh",
